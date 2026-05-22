@@ -1,0 +1,12 @@
+{
+  "_schema_notes_en": "Distribution Metadata for BCL-LTS-1.5. Modification after publication invalidates this file.",
+  "_schema_notes_fr": "Métadonnées de distribution pour BCL-LTS-1.5. La modification après publication invalide ce fichier.",
+  "system": "BCL-LTS-1.5",
+  "product_name": "INSERT_PROJECT_NAME_HERE",
+  "product_version": "INSERT_PRODUCT_VERSION_HERE",
+  "official_repository": "INSERT_REPO_HERE",
+  "CHANGE-LICENSE": "INSERT_LICENSE_HERE_SPDX_COMPATIBLE",
+  "restrictions": {
+    "competing_hosted_service": TRUE_OR_FALSE
+  }
+}
