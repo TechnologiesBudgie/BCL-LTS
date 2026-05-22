@@ -1,0 +1,194 @@
+LICENCE COMMERCIALE LTS BUDGIE 1.5 (BCL-LTS-1.5)
+BUDGIE COMMERCIAL LTS LICENSE 1.5
+
+Copyright © 2026 Systèmes Budgie
+
+FR: Ce document définit un système de licence commerciale source-available avec conversion automatique vers une licence open source lors d’événements définis de défaillance de continuité.
+EN: This document defines a source-available commercial licensing system with automatic conversion to an open-source license upon defined continuity failure events.
+
+FR: Le système comprend trois composants liés : la Licence, le EULA et les métadonnées de distribution.
+EN: The system includes three linked components: the License, the EULA, and distribution metadata.
+
+FR: En cas de conflit, la Licence prévaut pour l’interprétation juridique. Les métadonnées prévalent pour l’activation technique.
+EN: In case of conflict, the License governs legal interpretation. Metadata governs technical activation.
+
+---
+
+1. DÉFINITIONS / DEFINITIONS
+
+1.1 “Œuvre licenciée” / “Licensed Work”
+FR: Logiciel, code source, binaires et documentation.
+EN: Software, source code, binaries, and documentation.
+
+1.2 “Licenciant” / “Licensor”
+FR: Systèmes Budgie ou entité successeur liée contractuellement.
+EN: Systèmes Budgie or legally bound successor entity.
+
+1.3 “Usage en production” / “Production Use”
+FR: Utilisation en environnement réel ou commercial.
+EN: Use in real or commercial environments.
+
+1.4 “Licence de conversion” / “Change License”
+FR: Licence open source appliquée automatiquement lors de la conversion, correspondant à un identifiant SPDX valide et reconnu par OSI ou FSF.
+EN: Open-source license automatically applied upon conversion, corresponding to a valid SPDX identifier recognized by OSI or FSF.
+
+FR: Licence par défaut : Apache License 2.0.
+EN: Default license: Apache License 2.0.
+
+---
+
+1.5 “Dépôt public officiel” / “Official Public Repository”
+FR: Dépôt canonique désigné par Systèmes Budgie et signé par clé cryptographique contrôlée par le projet.
+EN: Canonical repository designated by Systèmes Budgie and signed with a project-controlled cryptographic key.
+
+---
+
+1.6 “Activité de maintenance substantielle” / “Substantive Maintenance Activity”
+FR: Commits signés et publiés dans le dépôt public officiel affectant le code source fonctionnel.
+EN: Signed commits published in the official public repository affecting functional source code.
+
+---
+
+1.7 “Métadonnées de distribution” / “Distribution Metadata”
+FR: Fichier immuable de configuration définissant les fonctionnalités activées pour une distribution donnée.
+EN: Immutable configuration file defining enabled features for a given distribution.
+
+FR: Toute modification après publication est invalide pour l’application de la licence.
+EN: Any modification after release is invalid for license enforcement.
+
+---
+
+2. OCTROI DES DROITS / GRANT OF RIGHTS
+   FR: Systèmes Budgie accorde une licence mondiale, non exclusive et non transférable permettant :
+   EN: Systèmes Budgie grants a worldwide, non-exclusive, non-transferable license allowing:
+
+FR: utilisation du logiciel
+EN: use of the software
+
+FR: modification interne
+EN: internal modification
+
+FR: usage en production
+EN: production use
+
+FR: Aucun autre droit n’est accordé.
+EN: No other rights are granted.
+
+---
+
+3. RESTRICTIONS / RESTRICTIONS
+   FR: Il est interdit de :
+   EN: You may not:
+
+FR: redistribuer l’Œuvre licenciée sans autorisation
+EN: redistribute the Licensed Work without authorization
+
+FR: concéder des sous-licences
+EN: sublicense
+
+FR: supprimer les mentions de licence
+EN: remove license notices
+
+FR: fournir un service concurrent hébergé si la restriction est activée dans les métadonnées (le caractère “concurrent” est apprécié selon l’usage fonctionnel du logiciel, indépendamment du branding)
+EN: provide a competing hosted service if this restriction is enabled in metadata (competition is determined by functional use, not branding)
+
+---
+
+4. CONTRIBUTIONS / CONTRIBUTIONS
+   FR: Les contributeurs conservent leurs droits d’auteur.
+   EN: Contributors retain copyright.
+
+FR: En contribuant, ils accordent une licence irrévocable permettant l’intégration et la conversion automatique de leurs contributions, et cette licence prévaut sur tout accord de contribution ultérieur.
+EN: By contributing, they grant an irrevocable license allowing integration and automatic conversion of their contributions, and this grant supersedes any later contributor agreement.
+
+---
+
+5. IRRÉVOCABILITÉ / IRREVOCABILITY
+   FR: Les droits accordés pour une version sont permanents et irrévocables.
+   EN: Rights granted for a version are permanent and irrevocable.
+
+---
+
+6. ÉVÉNEMENTS DE DÉFAILLANCE DE CONTINUITÉ / CONTINUITY FAILURE EVENTS
+   FR: Un Événement de défaillance de continuité survient si l’une des conditions suivantes est remplie.
+   EN: A Continuity Failure Event occurs if any condition is met.
+
+6.1 Dissolution / Legal Dissolution
+FR: Dissolution ou disparition juridique sans entité successeur assurant la maintenance du projet.
+EN: Legal dissolution or cessation without a successor entity maintaining the project.
+
+6.2 Acquisition / Stewardship Failure
+FR: Acquisition ou transfert de contrôle sans engagement public à maintenir une Activité de maintenance substantielle dans le dépôt officiel.
+EN: Acquisition or transfer of control without a public commitment to maintain Substantive Maintenance Activity in the official repository.
+
+6.3 Discontinuation
+FR: Arrêt du projet sans successeur assurant la maintenance.
+EN: Project discontinuation without a maintaining successor.
+
+6.4 Abandon / Abandonment
+FR: Absence d’Activité de maintenance substantielle dans le dépôt officiel pendant la période de grâce.
+EN: Absence of Substantive Maintenance Activity in the official repository during the grace period.
+
+---
+
+7. GRÂCE / GRACE PERIOD
+   FR: Délai de grâce : 12 mois. Le délai commence à la date du dernier commit d’Activité de maintenance substantielle dans le dépôt officiel.
+   EN: Grace period: 12 months. The period begins at the date of the last Substantive Maintenance Activity commit in the official repository.
+
+FR: Aucun déclenchement de conversion ne survient pendant cette période.
+EN: No conversion triggers occur during this period.
+
+---
+
+8. CONVERSION AUTOMATIQUE / AUTOMATIC CONVERSION
+   FR: Après expiration du délai de grâce sans reprise d’Activité de maintenance substantielle, l’Œuvre licenciée est automatiquement régie par la Licence de conversion.
+   EN: After the grace period without resumption of Substantive Maintenance Activity, the Licensed Work is automatically governed by the Change License.
+
+FR: La conversion est irréversible.
+EN: Conversion is irreversible.
+
+FR: Les termes de la Licence de conversion sont incorporés par référence.
+EN: The Change License terms are incorporated by reference.
+
+---
+
+9. MÉTADONNÉES / METADATA
+   FR: Les métadonnées de distribution sont la source de vérité technique pour l’activation des restrictions.
+   EN: Distribution metadata is the technical source of truth for restriction enforcement.
+
+---
+
+10. EULA / CONTRAT UTILISATEUR
+    FR: Le EULA confirme les fonctionnalités activées et conditions applicables.
+    EN: The EULA confirms enabled features and applicable conditions.
+
+FR: L’utilisation du logiciel implique acceptation du EULA et des métadonnées.
+EN: Use of the software implies acceptance of the EULA and metadata.
+
+---
+
+11. MARQUES / TRADEMARKS
+    FR: Aucun droit sur les marques ou logos.
+    EN: No rights to trademarks or logos.
+
+---
+
+12. GARANTIE / WARRANTY
+    FR: Logiciel fourni “tel quel”, sans garantie.
+    EN: Software provided “as is”, without warranty.
+
+---
+
+13. RESPONSABILITÉ / LIABILITY
+    FR: Systèmes Budgie décline toute responsabilité pour les dommages liés à l’utilisation du logiciel.
+    EN: Systèmes Budgie disclaims liability for damages arising from use of the software.
+
+---
+
+14. INTENTION / INTENT
+    FR: Ce système garantit la continuité d’accès au logiciel en cas de défaillance du licenciant.
+    EN: This system ensures continuity of access to the software in case of licensor failure.
+
+---
+
+FIN DE LA LICENCE / END OF LICENSE
